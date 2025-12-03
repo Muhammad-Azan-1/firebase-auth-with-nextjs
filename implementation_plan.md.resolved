@@ -1,0 +1,79 @@
+# Authentication Implementation Plan
+
+## Goal Description
+Implement a complete authentication system using Firebase Auth, Redux for state management, and Next.js Middleware for route protection.
+
+## Analysis of Current State
+- **Firebase**: Initialized in [lib/firebase.ts](file:///Users/muhammadazan/Developer/Nextjs/firebase-next/firebase-auth-with-nextjs/lib/firebase.ts).
+- **Redux**: [auth-actions.ts](file:///Users/muhammadazan/Developer/Nextjs/firebase-next/firebase-auth-with-nextjs/redux/actions/auth-actions.ts) exists but only creates a user in Firebase without updating Redux state. [authReducer.ts](file:///Users/muhammadazan/Developer/Nextjs/firebase-next/firebase-auth-with-nextjs/redux/reducers/authReducer.ts) is empty.
+- **UI**: [SignupForm](file:///Users/muhammadazan/Developer/Nextjs/firebase-next/firebase-auth-with-nextjs/components/SignupForm/SignupForm.tsx#8-92) and [LoginForm](file:///Users/muhammadazan/Developer/Nextjs/firebase-next/firebase-auth-with-nextjs/components/LoginForm/LoginForm.tsx#5-61) exist but are not fully connected to the auth logic.
+- **Middleware**: [middleware.ts](file:///Users/muhammadazan/Developer/Nextjs/firebase-next/firebase-auth-with-nextjs/middleware.ts) exists but is currently inactive.
+
+## Proposed Implementation Steps
+
+### 1. Redux Actions & Reducer (`redux/`)
+- **Update [authReducer.ts](file:///Users/muhammadazan/Developer/Nextjs/firebase-next/firebase-auth-with-nextjs/redux/reducers/authReducer.ts)**:
+  - Add state properties: `user` (to store user info), `loading` (boolean), `error` (string).
+  - Create reducers for:
+    - `loginStart`: Set loading to true.
+    - `loginSuccess`: Set user data, loading false, error null.
+    - `loginFailure`: Set error, loading false.
+    - `logout`: Clear user data.
+- **Update [auth-actions.ts](file:///Users/muhammadazan/Developer/Nextjs/firebase-next/firebase-auth-with-nextjs/redux/actions/auth-actions.ts)**:
+  - Implement `loginUser(email, password)`:
+    - Dispatch `loginStart`.
+    - Call `signInWithEmailAndPassword`.
+    - Dispatch `loginSuccess` on success.
+    - Dispatch `loginFailure` on error.
+  - Update [SignUpUser](file:///Users/muhammadazan/Developer/Nextjs/firebase-next/firebase-auth-with-nextjs/redux/actions/auth-actions.ts#6-36):
+    - Dispatch actions similar to login to update state after successful signup.
+  - Implement `logoutUser`:
+    - Call `signOut`.
+    - Dispatch `logout`.
+
+### 2. Session Management & Middleware ([middleware.ts](file:///Users/muhammadazan/Developer/Nextjs/firebase-next/firebase-auth-with-nextjs/middleware.ts))
+- **Cookie Strategy**:
+  - Since Firebase Auth runs on the client, we need a way to tell the server (Middleware) that the user is logged in.
+  - **Approach**: When a user logs in (in [auth-actions.ts](file:///Users/muhammadazan/Developer/Nextjs/firebase-next/firebase-auth-with-nextjs/redux/actions/auth-actions.ts)), set a cookie named `token` (using a library like `js-cookie` or native `document.cookie`).
+  - **Security Note**: Ideally, use Firebase Admin SDK to verify ID tokens on the server, but for a simple client-side redirection, checking for a cookie presence in Middleware is a common starting point.
+- **Update [middleware.ts](file:///Users/muhammadazan/Developer/Nextjs/firebase-next/firebase-auth-with-nextjs/middleware.ts)**:
+  - Uncomment and refine the logic to check for the `token` cookie.
+  - Redirect unauthenticated users from protected routes (e.g., `/dashboard`) to `/Login`.
+  - Redirect authenticated users from public auth routes (e.g., `/Login`, `/Signup`) to `/` or `/dashboard`.
+
+### 3. Auth State Persistence (`components/AuthProvider.tsx`)
+- **Problem**: Redux state is lost on page reload.
+- **Solution**: Create a generic `AuthProvider` component (or use `useEffect` in [layout.tsx](file:///Users/muhammadazan/Developer/Nextjs/firebase-next/firebase-auth-with-nextjs/app/layout.tsx)).
+  - Use `onAuthStateChanged` from Firebase.
+  - When Firebase detects a user, dispatch `loginSuccess` to restore Redux state.
+  - Ensure the cookie is also synced (set it if user exists, remove if not).
+
+### 4. Component Integration (`components/`)
+- **[LoginForm.tsx](file:///Users/muhammadazan/Developer/Nextjs/firebase-next/firebase-auth-with-nextjs/components/LoginForm/LoginForm.tsx)**:
+  - Dispatch `loginUser` on form submit.
+  - Display error messages from Redux state.
+  - Show loading spinner when `loading` is true.
+- **[SignupForm.tsx](file:///Users/muhammadazan/Developer/Nextjs/firebase-next/firebase-auth-with-nextjs/components/SignupForm/SignupForm.tsx)**:
+  - Ensure it dispatches the updated [SignUpUser](file:///Users/muhammadazan/Developer/Nextjs/firebase-next/firebase-auth-with-nextjs/redux/actions/auth-actions.ts#6-36) action.
+  - Handle errors and loading state.
+
+## Verification Plan
+
+### Manual Verification
+- **Signup Flow**:
+  1. Go to `/Signup`.
+  2. Create a new account.
+  3. Verify redirection to home/dashboard.
+  4. Verify user is created in Firebase Console (Auth & Firestore).
+  5. Verify Redux state shows user is logged in.
+- **Login Flow**:
+  1. Go to `/Login`.
+  2. Login with existing credentials.
+  3. Verify redirection.
+- **Protected Routes**:
+  1. Try to access a protected route (e.g., `/dashboard` if it exists, or just `/` if protected) without logging in. Verify redirect to `/Login`.
+  2. Log in and try to access `/Login`. Verify redirect to home.
+- **Persistence**:
+  1. Log in.
+  2. Refresh the page.
+  3. Verify user remains logged in (Redux state restored).

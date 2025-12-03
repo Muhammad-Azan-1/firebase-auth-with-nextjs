@@ -1,0 +1,49 @@
+"use client";
+import { useEffect } from "react";
+import { useDispatch } from "react-redux";
+import { onAuthStateChanged } from "firebase/auth";
+import { auth } from "@/lib/firebase";
+import { LOGIN_SUCCESS, LOGOUT } from "@/redux/reducers/authReducer";
+import { setCookie, deleteCookie } from "cookies-next";
+
+// this is the auth provider which provides the authentication to the pages which required it
+const AuthProvider = ({ children }: { children: React.ReactNode }) => {
+  console.log("auth provider rendered")
+  const dispatch = useDispatch();
+
+
+
+  useEffect(() => {
+    const unsubscribe = onAuthStateChanged(auth, (user) => {
+
+      console.log(user, " current user")
+
+      if (user) {
+        // 1. User is logged in: Sync Redux
+        dispatch(
+          LOGIN_SUCCESS({
+            uid: user.uid,
+            email: user.email,
+            displayName: user.displayName,
+          })
+        );
+
+        // 2. Set Cookie for Middleware (expires in 7 days)
+        // We set a simple flag. Security is handled by Firebase Client SDK.
+        setCookie("token", user.refreshToken || "logged-in", { maxAge: 60 * 60 * 24 * 7 });
+      } else {
+        // 1. User is logged out: Clear Redux
+        dispatch(LOGOUT());
+
+        // 2. Remove Cookie
+        deleteCookie("token");
+      }
+    });
+
+    return () => unsubscribe();
+  }, [dispatch]);
+
+  return <>{children}</>;
+};
+
+export default AuthProvider;

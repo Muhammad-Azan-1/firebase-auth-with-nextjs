@@ -1,0 +1,632 @@
+[debug] [2025-11-21T10:11:33.690Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-11-21T10:11:33.691Z] > authorizing via signed-in user (azan96593@gmail.com)
+[debug] [2025-11-21T10:11:33.693Z] Checked if tokens are valid: false, expires at: 1763705057484
+[debug] [2025-11-21T10:11:33.693Z] Checked if tokens are valid: false, expires at: 1763705057484
+[debug] [2025-11-21T10:11:33.693Z] > refreshing access token with scopes: []
+[debug] [2025-11-21T10:11:33.694Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-11-21T10:11:33.694Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-21T10:11:33.711Z] Checked if tokens are valid: false, expires at: 1763705057484
+[debug] [2025-11-21T10:11:33.711Z] Checked if tokens are valid: false, expires at: 1763705057484
+[debug] [2025-11-21T10:11:33.712Z] > refreshing access token with scopes: []
+[debug] [2025-11-21T10:11:33.712Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-11-21T10:11:33.712Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-21T10:11:33.713Z] Checked if tokens are valid: false, expires at: 1763705057484
+[debug] [2025-11-21T10:11:33.713Z] Checked if tokens are valid: false, expires at: 1763705057484
+[debug] [2025-11-21T10:11:33.713Z] > refreshing access token with scopes: []
+[debug] [2025-11-21T10:11:33.713Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-11-21T10:11:33.713Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-21T10:11:33.716Z] Checked if tokens are valid: false, expires at: 1763705057484
+[debug] [2025-11-21T10:11:33.716Z] Checked if tokens are valid: false, expires at: 1763705057484
+[debug] [2025-11-21T10:11:33.716Z] > refreshing access token with scopes: []
+[debug] [2025-11-21T10:11:33.716Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-11-21T10:11:33.716Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-21T10:11:33.716Z] Checked if tokens are valid: false, expires at: 1763705057484
+[debug] [2025-11-21T10:11:33.716Z] Checked if tokens are valid: false, expires at: 1763705057484
+[debug] [2025-11-21T10:11:33.717Z] > refreshing access token with scopes: []
+[debug] [2025-11-21T10:11:33.717Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-11-21T10:11:33.717Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-21T10:11:33.717Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-11-21T10:11:33.717Z] > authorizing via signed-in user (azan96593@gmail.com)
+[debug] [2025-11-21T10:11:33.717Z] Checked if tokens are valid: false, expires at: 1763705057484
+[debug] [2025-11-21T10:11:33.717Z] Checked if tokens are valid: false, expires at: 1763705057484
+[debug] [2025-11-21T10:11:33.717Z] > refreshing access token with scopes: []
+[debug] [2025-11-21T10:11:33.717Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-11-21T10:11:33.717Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-21T10:11:33.718Z] Checked if tokens are valid: false, expires at: 1763705057484
+[debug] [2025-11-21T10:11:33.718Z] Checked if tokens are valid: false, expires at: 1763705057484
+[debug] [2025-11-21T10:11:33.718Z] > refreshing access token with scopes: []
+[debug] [2025-11-21T10:11:33.718Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-11-21T10:11:33.718Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-21T10:11:33.718Z] Checked if tokens are valid: false, expires at: 1763705057484
+[debug] [2025-11-21T10:11:33.718Z] Checked if tokens are valid: false, expires at: 1763705057484
+[debug] [2025-11-21T10:11:33.718Z] > refreshing access token with scopes: []
+[debug] [2025-11-21T10:11:33.718Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-11-21T10:11:33.718Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-21T10:11:33.719Z] Checked if tokens are valid: false, expires at: 1763705057484
+[debug] [2025-11-21T10:11:33.719Z] Checked if tokens are valid: false, expires at: 1763705057484
+[debug] [2025-11-21T10:11:33.719Z] > refreshing access token with scopes: []
+[debug] [2025-11-21T10:11:33.719Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-11-21T10:11:33.719Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-21T10:11:33.721Z] Checked if tokens are valid: false, expires at: 1763705057484
+[debug] [2025-11-21T10:11:33.721Z] Checked if tokens are valid: false, expires at: 1763705057484
+[debug] [2025-11-21T10:11:33.721Z] > refreshing access token with scopes: []
+[debug] [2025-11-21T10:11:33.721Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-11-21T10:11:33.721Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-21T10:11:34.024Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-11-21T10:11:34.024Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-21T10:11:34.053Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/cloudfunctions.googleapis.com [none]
+[debug] [2025-11-21T10:11:34.053Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/cloudfunctions.googleapis.com x-goog-quota-user=projects/azan-gemini
+[debug] [2025-11-21T10:11:34.056Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-11-21T10:11:34.056Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-21T10:11:34.068Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebaseapphosting.googleapis.com [none]
+[debug] [2025-11-21T10:11:34.068Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebaseapphosting.googleapis.com x-goog-quota-user=projects/azan-gemini
+[debug] [2025-11-21T10:11:34.069Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-11-21T10:11:34.069Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-21T10:11:34.076Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firestore.googleapis.com [none]
+[debug] [2025-11-21T10:11:34.076Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firestore.googleapis.com x-goog-quota-user=projects/azan-gemini
+[debug] [2025-11-21T10:11:34.077Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-11-21T10:11:34.077Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-21T10:11:34.083Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebasedataconnect.googleapis.com [none]
+[debug] [2025-11-21T10:11:34.083Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebasedataconnect.googleapis.com x-goog-quota-user=projects/azan-gemini
+[debug] [2025-11-21T10:11:34.084Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-11-21T10:11:34.084Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-21T10:11:34.092Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebaseapphosting.googleapis.com [none]
+[debug] [2025-11-21T10:11:34.092Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebaseapphosting.googleapis.com x-goog-quota-user=projects/azan-gemini
+[debug] [2025-11-21T10:11:34.093Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-11-21T10:11:34.093Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-21T10:11:34.099Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firestore.googleapis.com [none]
+[debug] [2025-11-21T10:11:34.099Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firestore.googleapis.com x-goog-quota-user=projects/azan-gemini
+[debug] [2025-11-21T10:11:34.099Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-11-21T10:11:34.099Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-21T10:11:34.107Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/cloudfunctions.googleapis.com [none]
+[debug] [2025-11-21T10:11:34.107Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/cloudfunctions.googleapis.com x-goog-quota-user=projects/azan-gemini
+[debug] [2025-11-21T10:11:34.108Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-11-21T10:11:34.108Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-21T10:11:34.115Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebasedataconnect.googleapis.com [none]
+[debug] [2025-11-21T10:11:34.115Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebasedataconnect.googleapis.com x-goog-quota-user=projects/azan-gemini
+[debug] [2025-11-21T10:11:34.278Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-11-21T10:11:34.278Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-21T10:11:34.286Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebaseio.com [none]
+[debug] [2025-11-21T10:11:34.286Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebaseio.com x-goog-quota-user=projects/azan-gemini
+[debug] [2025-11-21T10:11:34.290Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-11-21T10:11:34.290Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-21T10:11:34.296Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebaseio.com [none]
+[debug] [2025-11-21T10:11:34.296Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebaseio.com x-goog-quota-user=projects/azan-gemini
+[debug] [2025-11-21T10:11:35.411Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/cloudfunctions.googleapis.com 403
+[debug] [2025-11-21T10:11:35.411Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/cloudfunctions.googleapis.com [omitted]
+[debug] [2025-11-21T10:11:35.422Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebaseapphosting.googleapis.com 403
+[debug] [2025-11-21T10:11:35.422Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebaseapphosting.googleapis.com [omitted]
+[debug] [2025-11-21T10:11:35.434Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebaseapphosting.googleapis.com 403
+[debug] [2025-11-21T10:11:35.434Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebaseapphosting.googleapis.com [omitted]
+[debug] [2025-11-21T10:11:35.436Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firestore.googleapis.com 403
+[debug] [2025-11-21T10:11:35.436Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firestore.googleapis.com [omitted]
+[debug] [2025-11-21T10:11:35.442Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firestore.googleapis.com 403
+[debug] [2025-11-21T10:11:35.442Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firestore.googleapis.com [omitted]
+[debug] [2025-11-21T10:11:35.447Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebasedataconnect.googleapis.com 403
+[debug] [2025-11-21T10:11:35.447Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebasedataconnect.googleapis.com [omitted]
+[debug] [2025-11-21T10:11:35.460Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/cloudfunctions.googleapis.com 403
+[debug] [2025-11-21T10:11:35.460Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/cloudfunctions.googleapis.com [omitted]
+[debug] [2025-11-21T10:11:35.466Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebasedataconnect.googleapis.com 403
+[debug] [2025-11-21T10:11:35.466Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebasedataconnect.googleapis.com [omitted]
+[debug] [2025-11-21T10:11:35.675Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebaseio.com 403
+[debug] [2025-11-21T10:11:35.675Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebaseio.com [omitted]
+[debug] [2025-11-21T10:11:35.685Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebaseio.com 403
+[debug] [2025-11-21T10:11:35.685Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebaseio.com [omitted]
+[debug] [2025-11-21T10:11:35.688Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-11-21T10:11:35.689Z] > authorizing via signed-in user (azan96593@gmail.com)
+[debug] [2025-11-21T10:11:35.690Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-11-21T10:11:35.690Z] > authorizing via signed-in user (azan96593@gmail.com)
+[debug] [2025-11-21T10:11:35.694Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-11-21T10:11:35.694Z] > authorizing via signed-in user (azan96593@gmail.com)
+[debug] [2025-11-21T10:11:35.695Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-11-21T10:11:35.695Z] > authorizing via signed-in user (azan96593@gmail.com)
+[debug] [2025-11-21T11:15:41.629Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-11-21T11:15:41.631Z] > authorizing via signed-in user (azan96593@gmail.com)
+[debug] [2025-11-21T11:15:41.633Z] Checked if tokens are valid: false, expires at: 1763723493290
+[debug] [2025-11-21T11:15:41.633Z] Checked if tokens are valid: false, expires at: 1763723493290
+[debug] [2025-11-21T11:15:41.633Z] > refreshing access token with scopes: []
+[debug] [2025-11-21T11:15:41.634Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-11-21T11:15:41.634Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-21T11:15:41.651Z] Checked if tokens are valid: false, expires at: 1763723493290
+[debug] [2025-11-21T11:15:41.651Z] Checked if tokens are valid: false, expires at: 1763723493290
+[debug] [2025-11-21T11:15:41.652Z] > refreshing access token with scopes: []
+[debug] [2025-11-21T11:15:41.652Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-11-21T11:15:41.652Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-21T11:15:41.653Z] Checked if tokens are valid: false, expires at: 1763723493290
+[debug] [2025-11-21T11:15:41.653Z] Checked if tokens are valid: false, expires at: 1763723493290
+[debug] [2025-11-21T11:15:41.653Z] > refreshing access token with scopes: []
+[debug] [2025-11-21T11:15:41.653Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-11-21T11:15:41.653Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-21T11:15:41.656Z] Checked if tokens are valid: false, expires at: 1763723493290
+[debug] [2025-11-21T11:15:41.656Z] Checked if tokens are valid: false, expires at: 1763723493290
+[debug] [2025-11-21T11:15:41.656Z] > refreshing access token with scopes: []
+[debug] [2025-11-21T11:15:41.656Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-11-21T11:15:41.656Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-21T11:15:41.656Z] Checked if tokens are valid: false, expires at: 1763723493290
+[debug] [2025-11-21T11:15:41.656Z] Checked if tokens are valid: false, expires at: 1763723493290
+[debug] [2025-11-21T11:15:41.656Z] > refreshing access token with scopes: []
+[debug] [2025-11-21T11:15:41.657Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-11-21T11:15:41.657Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-21T11:15:41.657Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-11-21T11:15:41.657Z] > authorizing via signed-in user (azan96593@gmail.com)
+[debug] [2025-11-21T11:15:41.657Z] Checked if tokens are valid: false, expires at: 1763723493290
+[debug] [2025-11-21T11:15:41.657Z] Checked if tokens are valid: false, expires at: 1763723493290
+[debug] [2025-11-21T11:15:41.657Z] > refreshing access token with scopes: []
+[debug] [2025-11-21T11:15:41.657Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-11-21T11:15:41.657Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-21T11:15:41.658Z] Checked if tokens are valid: false, expires at: 1763723493290
+[debug] [2025-11-21T11:15:41.658Z] Checked if tokens are valid: false, expires at: 1763723493290
+[debug] [2025-11-21T11:15:41.658Z] > refreshing access token with scopes: []
+[debug] [2025-11-21T11:15:41.658Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-11-21T11:15:41.658Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-21T11:15:41.658Z] Checked if tokens are valid: false, expires at: 1763723493290
+[debug] [2025-11-21T11:15:41.658Z] Checked if tokens are valid: false, expires at: 1763723493290
+[debug] [2025-11-21T11:15:41.658Z] > refreshing access token with scopes: []
+[debug] [2025-11-21T11:15:41.658Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-11-21T11:15:41.658Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-21T11:15:41.659Z] Checked if tokens are valid: false, expires at: 1763723493290
+[debug] [2025-11-21T11:15:41.659Z] Checked if tokens are valid: false, expires at: 1763723493290
+[debug] [2025-11-21T11:15:41.659Z] > refreshing access token with scopes: []
+[debug] [2025-11-21T11:15:41.659Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-11-21T11:15:41.659Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-21T11:15:41.660Z] Checked if tokens are valid: false, expires at: 1763723493290
+[debug] [2025-11-21T11:15:41.660Z] Checked if tokens are valid: false, expires at: 1763723493290
+[debug] [2025-11-21T11:15:41.660Z] > refreshing access token with scopes: []
+[debug] [2025-11-21T11:15:41.661Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-11-21T11:15:41.661Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-21T11:15:41.997Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-11-21T11:15:41.997Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-21T11:15:42.026Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebaseapphosting.googleapis.com [none]
+[debug] [2025-11-21T11:15:42.026Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebaseapphosting.googleapis.com x-goog-quota-user=projects/azan-gemini
+[debug] [2025-11-21T11:15:42.027Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-11-21T11:15:42.027Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-21T11:15:42.041Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firestore.googleapis.com [none]
+[debug] [2025-11-21T11:15:42.041Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firestore.googleapis.com x-goog-quota-user=projects/azan-gemini
+[debug] [2025-11-21T11:15:42.044Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-11-21T11:15:42.044Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-21T11:15:42.052Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/cloudfunctions.googleapis.com [none]
+[debug] [2025-11-21T11:15:42.052Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/cloudfunctions.googleapis.com x-goog-quota-user=projects/azan-gemini
+[debug] [2025-11-21T11:15:42.052Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-11-21T11:15:42.052Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-21T11:15:42.059Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebaseio.com [none]
+[debug] [2025-11-21T11:15:42.059Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebaseio.com x-goog-quota-user=projects/azan-gemini
+[debug] [2025-11-21T11:15:42.063Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-11-21T11:15:42.063Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-21T11:15:42.071Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebaseapphosting.googleapis.com [none]
+[debug] [2025-11-21T11:15:42.071Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebaseapphosting.googleapis.com x-goog-quota-user=projects/azan-gemini
+[debug] [2025-11-21T11:15:42.071Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-11-21T11:15:42.071Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-21T11:15:42.078Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebasedataconnect.googleapis.com [none]
+[debug] [2025-11-21T11:15:42.078Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebasedataconnect.googleapis.com x-goog-quota-user=projects/azan-gemini
+[debug] [2025-11-21T11:15:42.079Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-11-21T11:15:42.079Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-21T11:15:42.087Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebasedataconnect.googleapis.com [none]
+[debug] [2025-11-21T11:15:42.087Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebasedataconnect.googleapis.com x-goog-quota-user=projects/azan-gemini
+[debug] [2025-11-21T11:15:42.088Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-11-21T11:15:42.088Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-21T11:15:42.096Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firestore.googleapis.com [none]
+[debug] [2025-11-21T11:15:42.096Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firestore.googleapis.com x-goog-quota-user=projects/azan-gemini
+[debug] [2025-11-21T11:15:42.096Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-11-21T11:15:42.096Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-21T11:15:42.105Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebaseio.com [none]
+[debug] [2025-11-21T11:15:42.105Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebaseio.com x-goog-quota-user=projects/azan-gemini
+[debug] [2025-11-21T11:15:42.106Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-11-21T11:15:42.106Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-21T11:15:42.112Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/cloudfunctions.googleapis.com [none]
+[debug] [2025-11-21T11:15:42.112Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/cloudfunctions.googleapis.com x-goog-quota-user=projects/azan-gemini
+[debug] [2025-11-21T11:15:43.497Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firestore.googleapis.com 403
+[debug] [2025-11-21T11:15:43.497Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firestore.googleapis.com [omitted]
+[debug] [2025-11-21T11:15:43.499Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebaseapphosting.googleapis.com 403
+[debug] [2025-11-21T11:15:43.499Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebaseapphosting.googleapis.com [omitted]
+[debug] [2025-11-21T11:15:43.502Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebasedataconnect.googleapis.com 403
+[debug] [2025-11-21T11:15:43.502Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebasedataconnect.googleapis.com [omitted]
+[debug] [2025-11-21T11:15:43.505Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebaseio.com 403
+[debug] [2025-11-21T11:15:43.505Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebaseio.com [omitted]
+[debug] [2025-11-21T11:15:43.506Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebasedataconnect.googleapis.com 403
+[debug] [2025-11-21T11:15:43.506Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebasedataconnect.googleapis.com [omitted]
+[debug] [2025-11-21T11:15:43.508Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebaseio.com 403
+[debug] [2025-11-21T11:15:43.508Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebaseio.com [omitted]
+[debug] [2025-11-21T11:15:43.514Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/cloudfunctions.googleapis.com 403
+[debug] [2025-11-21T11:15:43.514Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/cloudfunctions.googleapis.com [omitted]
+[debug] [2025-11-21T11:15:43.517Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firestore.googleapis.com 403
+[debug] [2025-11-21T11:15:43.517Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firestore.googleapis.com [omitted]
+[debug] [2025-11-21T11:15:43.521Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/cloudfunctions.googleapis.com 403
+[debug] [2025-11-21T11:15:43.521Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/cloudfunctions.googleapis.com [omitted]
+[debug] [2025-11-21T11:15:43.523Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-11-21T11:15:43.523Z] > authorizing via signed-in user (azan96593@gmail.com)
+[debug] [2025-11-21T11:15:43.524Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-11-21T11:15:43.524Z] > authorizing via signed-in user (azan96593@gmail.com)
+[debug] [2025-11-21T11:15:43.525Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebaseapphosting.googleapis.com 403
+[debug] [2025-11-21T11:15:43.525Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebaseapphosting.googleapis.com [omitted]
+[debug] [2025-11-21T11:15:43.529Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-11-21T11:15:43.529Z] > authorizing via signed-in user (azan96593@gmail.com)
+[debug] [2025-11-21T11:15:43.530Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-11-21T11:15:43.530Z] > authorizing via signed-in user (azan96593@gmail.com)
+[debug] [2025-11-21T11:16:30.937Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-11-21T11:16:30.938Z] > authorizing via signed-in user (azan96593@gmail.com)
+[debug] [2025-11-21T11:16:30.940Z] Checked if tokens are valid: true, expires at: 1763727341106
+[debug] [2025-11-21T11:16:30.940Z] Checked if tokens are valid: true, expires at: 1763727341106
+[debug] [2025-11-21T11:16:30.940Z] Checked if tokens are valid: true, expires at: 1763727341106
+[debug] [2025-11-21T11:16:30.940Z] Checked if tokens are valid: true, expires at: 1763727341106
+[debug] [2025-11-21T11:16:30.941Z] Checked if tokens are valid: true, expires at: 1763727341106
+[debug] [2025-11-21T11:16:30.941Z] Checked if tokens are valid: true, expires at: 1763727341106
+[debug] [2025-11-21T11:16:30.944Z] Checked if tokens are valid: true, expires at: 1763727341106
+[debug] [2025-11-21T11:16:30.944Z] Checked if tokens are valid: true, expires at: 1763727341106
+[debug] [2025-11-21T11:16:30.944Z] Checked if tokens are valid: true, expires at: 1763727341106
+[debug] [2025-11-21T11:16:30.944Z] Checked if tokens are valid: true, expires at: 1763727341106
+[debug] [2025-11-21T11:16:30.944Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-11-21T11:16:30.944Z] > authorizing via signed-in user (azan96593@gmail.com)
+[debug] [2025-11-21T11:16:30.944Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firestore.googleapis.com [none]
+[debug] [2025-11-21T11:16:30.944Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firestore.googleapis.com x-goog-quota-user=projects/azan-gemini
+[debug] [2025-11-21T11:16:30.966Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebasedataconnect.googleapis.com [none]
+[debug] [2025-11-21T11:16:30.966Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebasedataconnect.googleapis.com x-goog-quota-user=projects/azan-gemini
+[debug] [2025-11-21T11:16:30.968Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/cloudfunctions.googleapis.com [none]
+[debug] [2025-11-21T11:16:30.968Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/cloudfunctions.googleapis.com x-goog-quota-user=projects/azan-gemini
+[debug] [2025-11-21T11:16:30.968Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebaseapphosting.googleapis.com [none]
+[debug] [2025-11-21T11:16:30.968Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebaseapphosting.googleapis.com x-goog-quota-user=projects/azan-gemini
+[debug] [2025-11-21T11:16:30.969Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebaseio.com [none]
+[debug] [2025-11-21T11:16:30.969Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebaseio.com x-goog-quota-user=projects/azan-gemini
+[debug] [2025-11-21T11:16:30.970Z] Checked if tokens are valid: true, expires at: 1763727341106
+[debug] [2025-11-21T11:16:30.970Z] Checked if tokens are valid: true, expires at: 1763727341106
+[debug] [2025-11-21T11:16:30.970Z] Checked if tokens are valid: true, expires at: 1763727341106
+[debug] [2025-11-21T11:16:30.970Z] Checked if tokens are valid: true, expires at: 1763727341106
+[debug] [2025-11-21T11:16:30.970Z] Checked if tokens are valid: true, expires at: 1763727341106
+[debug] [2025-11-21T11:16:30.970Z] Checked if tokens are valid: true, expires at: 1763727341106
+[debug] [2025-11-21T11:16:30.971Z] Checked if tokens are valid: true, expires at: 1763727341106
+[debug] [2025-11-21T11:16:30.971Z] Checked if tokens are valid: true, expires at: 1763727341106
+[debug] [2025-11-21T11:16:30.971Z] Checked if tokens are valid: true, expires at: 1763727341106
+[debug] [2025-11-21T11:16:30.971Z] Checked if tokens are valid: true, expires at: 1763727341106
+[debug] [2025-11-21T11:16:30.971Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firestore.googleapis.com [none]
+[debug] [2025-11-21T11:16:30.972Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firestore.googleapis.com x-goog-quota-user=projects/azan-gemini
+[debug] [2025-11-21T11:16:30.973Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebasedataconnect.googleapis.com [none]
+[debug] [2025-11-21T11:16:30.973Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebasedataconnect.googleapis.com x-goog-quota-user=projects/azan-gemini
+[debug] [2025-11-21T11:16:30.973Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/cloudfunctions.googleapis.com [none]
+[debug] [2025-11-21T11:16:30.973Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/cloudfunctions.googleapis.com x-goog-quota-user=projects/azan-gemini
+[debug] [2025-11-21T11:16:30.974Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebaseapphosting.googleapis.com [none]
+[debug] [2025-11-21T11:16:30.974Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebaseapphosting.googleapis.com x-goog-quota-user=projects/azan-gemini
+[debug] [2025-11-21T11:16:30.977Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebaseio.com [none]
+[debug] [2025-11-21T11:16:30.977Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebaseio.com x-goog-quota-user=projects/azan-gemini
+[debug] [2025-11-21T11:16:32.349Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firestore.googleapis.com 403
+[debug] [2025-11-21T11:16:32.349Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firestore.googleapis.com [omitted]
+[debug] [2025-11-21T11:16:32.358Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebaseio.com 403
+[debug] [2025-11-21T11:16:32.358Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebaseio.com [omitted]
+[debug] [2025-11-21T11:16:32.361Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebaseapphosting.googleapis.com 403
+[debug] [2025-11-21T11:16:32.361Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebaseapphosting.googleapis.com [omitted]
+[debug] [2025-11-21T11:16:32.405Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebasedataconnect.googleapis.com 403
+[debug] [2025-11-21T11:16:32.405Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebasedataconnect.googleapis.com [omitted]
+[debug] [2025-11-21T11:16:32.410Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebaseio.com 403
+[debug] [2025-11-21T11:16:32.410Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebaseio.com [omitted]
+[debug] [2025-11-21T11:16:32.580Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebasedataconnect.googleapis.com 403
+[debug] [2025-11-21T11:16:32.580Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebasedataconnect.googleapis.com [omitted]
+[debug] [2025-11-21T11:16:32.598Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firestore.googleapis.com 403
+[debug] [2025-11-21T11:16:32.598Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firestore.googleapis.com [omitted]
+[debug] [2025-11-21T11:16:32.608Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/cloudfunctions.googleapis.com 403
+[debug] [2025-11-21T11:16:32.608Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/cloudfunctions.googleapis.com [omitted]
+[debug] [2025-11-21T11:16:32.635Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebaseapphosting.googleapis.com 403
+[debug] [2025-11-21T11:16:32.635Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebaseapphosting.googleapis.com [omitted]
+[debug] [2025-11-21T11:16:32.636Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-11-21T11:16:32.636Z] > authorizing via signed-in user (azan96593@gmail.com)
+[debug] [2025-11-21T11:16:32.637Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-11-21T11:16:32.637Z] > authorizing via signed-in user (azan96593@gmail.com)
+[debug] [2025-11-21T11:16:32.638Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-11-21T11:16:32.638Z] > authorizing via signed-in user (azan96593@gmail.com)
+[debug] [2025-11-21T11:16:32.639Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-11-21T11:16:32.639Z] > authorizing via signed-in user (azan96593@gmail.com)
+[debug] [2025-11-21T11:16:32.920Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/cloudfunctions.googleapis.com 403
+[debug] [2025-11-21T11:16:32.920Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/cloudfunctions.googleapis.com [omitted]
+[debug] [2025-11-21T11:49:05.081Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-11-21T11:49:05.082Z] > authorizing via signed-in user (azan96593@gmail.com)
+[debug] [2025-11-21T11:49:05.084Z] Checked if tokens are valid: true, expires at: 1763727341106
+[debug] [2025-11-21T11:49:05.084Z] Checked if tokens are valid: true, expires at: 1763727341106
+[debug] [2025-11-21T11:49:05.084Z] Checked if tokens are valid: true, expires at: 1763727341106
+[debug] [2025-11-21T11:49:05.085Z] Checked if tokens are valid: true, expires at: 1763727341106
+[debug] [2025-11-21T11:49:05.085Z] Checked if tokens are valid: true, expires at: 1763727341106
+[debug] [2025-11-21T11:49:05.085Z] Checked if tokens are valid: true, expires at: 1763727341106
+[debug] [2025-11-21T11:49:05.088Z] Checked if tokens are valid: true, expires at: 1763727341106
+[debug] [2025-11-21T11:49:05.088Z] Checked if tokens are valid: true, expires at: 1763727341106
+[debug] [2025-11-21T11:49:05.088Z] Checked if tokens are valid: true, expires at: 1763727341106
+[debug] [2025-11-21T11:49:05.088Z] Checked if tokens are valid: true, expires at: 1763727341106
+[debug] [2025-11-21T11:49:05.088Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-11-21T11:49:05.089Z] > authorizing via signed-in user (azan96593@gmail.com)
+[debug] [2025-11-21T11:49:05.089Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firestore.googleapis.com [none]
+[debug] [2025-11-21T11:49:05.089Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firestore.googleapis.com x-goog-quota-user=projects/azan-gemini
+[debug] [2025-11-21T11:49:05.108Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebasedataconnect.googleapis.com [none]
+[debug] [2025-11-21T11:49:05.108Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebasedataconnect.googleapis.com x-goog-quota-user=projects/azan-gemini
+[debug] [2025-11-21T11:49:05.109Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/cloudfunctions.googleapis.com [none]
+[debug] [2025-11-21T11:49:05.109Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/cloudfunctions.googleapis.com x-goog-quota-user=projects/azan-gemini
+[debug] [2025-11-21T11:49:05.109Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebaseapphosting.googleapis.com [none]
+[debug] [2025-11-21T11:49:05.109Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebaseapphosting.googleapis.com x-goog-quota-user=projects/azan-gemini
+[debug] [2025-11-21T11:49:05.110Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebaseio.com [none]
+[debug] [2025-11-21T11:49:05.110Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebaseio.com x-goog-quota-user=projects/azan-gemini
+[debug] [2025-11-21T11:49:05.110Z] Checked if tokens are valid: true, expires at: 1763727341106
+[debug] [2025-11-21T11:49:05.110Z] Checked if tokens are valid: true, expires at: 1763727341106
+[debug] [2025-11-21T11:49:05.110Z] Checked if tokens are valid: true, expires at: 1763727341106
+[debug] [2025-11-21T11:49:05.110Z] Checked if tokens are valid: true, expires at: 1763727341106
+[debug] [2025-11-21T11:49:05.110Z] Checked if tokens are valid: true, expires at: 1763727341106
+[debug] [2025-11-21T11:49:05.110Z] Checked if tokens are valid: true, expires at: 1763727341106
+[debug] [2025-11-21T11:49:05.111Z] Checked if tokens are valid: true, expires at: 1763727341106
+[debug] [2025-11-21T11:49:05.111Z] Checked if tokens are valid: true, expires at: 1763727341106
+[debug] [2025-11-21T11:49:05.111Z] Checked if tokens are valid: true, expires at: 1763727341106
+[debug] [2025-11-21T11:49:05.111Z] Checked if tokens are valid: true, expires at: 1763727341106
+[debug] [2025-11-21T11:49:05.111Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firestore.googleapis.com [none]
+[debug] [2025-11-21T11:49:05.111Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firestore.googleapis.com x-goog-quota-user=projects/azan-gemini
+[debug] [2025-11-21T11:49:05.112Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebasedataconnect.googleapis.com [none]
+[debug] [2025-11-21T11:49:05.112Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebasedataconnect.googleapis.com x-goog-quota-user=projects/azan-gemini
+[debug] [2025-11-21T11:49:05.112Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/cloudfunctions.googleapis.com [none]
+[debug] [2025-11-21T11:49:05.112Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/cloudfunctions.googleapis.com x-goog-quota-user=projects/azan-gemini
+[debug] [2025-11-21T11:49:05.112Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebaseapphosting.googleapis.com [none]
+[debug] [2025-11-21T11:49:05.112Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebaseapphosting.googleapis.com x-goog-quota-user=projects/azan-gemini
+[debug] [2025-11-21T11:49:05.113Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebaseio.com [none]
+[debug] [2025-11-21T11:49:05.113Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebaseio.com x-goog-quota-user=projects/azan-gemini
+[debug] [2025-11-21T11:49:06.578Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebaseio.com 403
+[debug] [2025-11-21T11:49:06.578Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebaseio.com [omitted]
+[debug] [2025-11-21T11:49:06.583Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebaseapphosting.googleapis.com 403
+[debug] [2025-11-21T11:49:06.583Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebaseapphosting.googleapis.com [omitted]
+[debug] [2025-11-21T11:49:06.583Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/cloudfunctions.googleapis.com 403
+[debug] [2025-11-21T11:49:06.583Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/cloudfunctions.googleapis.com [omitted]
+[debug] [2025-11-21T11:49:06.584Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebasedataconnect.googleapis.com 403
+[debug] [2025-11-21T11:49:06.584Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebasedataconnect.googleapis.com [omitted]
+[debug] [2025-11-21T11:49:06.584Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firestore.googleapis.com 403
+[debug] [2025-11-21T11:49:06.584Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firestore.googleapis.com [omitted]
+[debug] [2025-11-21T11:49:06.585Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebaseapphosting.googleapis.com 403
+[debug] [2025-11-21T11:49:06.585Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebaseapphosting.googleapis.com [omitted]
+[debug] [2025-11-21T11:49:06.587Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebasedataconnect.googleapis.com 403
+[debug] [2025-11-21T11:49:06.587Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebasedataconnect.googleapis.com [omitted]
+[debug] [2025-11-21T11:49:06.806Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firestore.googleapis.com 403
+[debug] [2025-11-21T11:49:06.806Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firestore.googleapis.com [omitted]
+[debug] [2025-11-21T11:49:06.810Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebaseio.com 403
+[debug] [2025-11-21T11:49:06.810Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebaseio.com [omitted]
+[debug] [2025-11-21T11:49:06.811Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-11-21T11:49:06.811Z] > authorizing via signed-in user (azan96593@gmail.com)
+[debug] [2025-11-21T11:49:06.811Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-11-21T11:49:06.811Z] > authorizing via signed-in user (azan96593@gmail.com)
+[debug] [2025-11-21T11:49:06.813Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-11-21T11:49:06.813Z] > authorizing via signed-in user (azan96593@gmail.com)
+[debug] [2025-11-21T11:49:06.813Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-11-21T11:49:06.813Z] > authorizing via signed-in user (azan96593@gmail.com)
+[debug] [2025-11-21T11:49:06.822Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/cloudfunctions.googleapis.com 403
+[debug] [2025-11-21T11:49:06.822Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/cloudfunctions.googleapis.com [omitted]
+[debug] [2025-11-22T10:15:12.157Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-11-22T10:15:12.159Z] > authorizing via signed-in user (azan96593@gmail.com)
+[debug] [2025-11-22T10:15:12.161Z] Checked if tokens are valid: false, expires at: 1763806611298
+[debug] [2025-11-22T10:15:12.161Z] Checked if tokens are valid: false, expires at: 1763806611298
+[debug] [2025-11-22T10:15:12.161Z] > refreshing access token with scopes: []
+[debug] [2025-11-22T10:15:12.162Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-11-22T10:15:12.162Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-22T10:15:12.180Z] Checked if tokens are valid: false, expires at: 1763806611298
+[debug] [2025-11-22T10:15:12.181Z] Checked if tokens are valid: false, expires at: 1763806611298
+[debug] [2025-11-22T10:15:12.181Z] > refreshing access token with scopes: []
+[debug] [2025-11-22T10:15:12.181Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-11-22T10:15:12.181Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-22T10:15:12.182Z] Checked if tokens are valid: false, expires at: 1763806611298
+[debug] [2025-11-22T10:15:12.182Z] Checked if tokens are valid: false, expires at: 1763806611298
+[debug] [2025-11-22T10:15:12.182Z] > refreshing access token with scopes: []
+[debug] [2025-11-22T10:15:12.182Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-11-22T10:15:12.182Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-22T10:15:12.185Z] Checked if tokens are valid: false, expires at: 1763806611298
+[debug] [2025-11-22T10:15:12.185Z] Checked if tokens are valid: false, expires at: 1763806611298
+[debug] [2025-11-22T10:15:12.185Z] > refreshing access token with scopes: []
+[debug] [2025-11-22T10:15:12.185Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-11-22T10:15:12.185Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-22T10:15:12.186Z] Checked if tokens are valid: false, expires at: 1763806611298
+[debug] [2025-11-22T10:15:12.186Z] Checked if tokens are valid: false, expires at: 1763806611298
+[debug] [2025-11-22T10:15:12.186Z] > refreshing access token with scopes: []
+[debug] [2025-11-22T10:15:12.186Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-11-22T10:15:12.186Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-22T10:15:12.186Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-11-22T10:15:12.187Z] > authorizing via signed-in user (azan96593@gmail.com)
+[debug] [2025-11-22T10:15:12.187Z] Checked if tokens are valid: false, expires at: 1763806611298
+[debug] [2025-11-22T10:15:12.187Z] Checked if tokens are valid: false, expires at: 1763806611298
+[debug] [2025-11-22T10:15:12.187Z] > refreshing access token with scopes: []
+[debug] [2025-11-22T10:15:12.187Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-11-22T10:15:12.187Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-22T10:15:12.187Z] Checked if tokens are valid: false, expires at: 1763806611298
+[debug] [2025-11-22T10:15:12.187Z] Checked if tokens are valid: false, expires at: 1763806611298
+[debug] [2025-11-22T10:15:12.187Z] > refreshing access token with scopes: []
+[debug] [2025-11-22T10:15:12.187Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-11-22T10:15:12.187Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-22T10:15:12.188Z] Checked if tokens are valid: false, expires at: 1763806611298
+[debug] [2025-11-22T10:15:12.188Z] Checked if tokens are valid: false, expires at: 1763806611298
+[debug] [2025-11-22T10:15:12.188Z] > refreshing access token with scopes: []
+[debug] [2025-11-22T10:15:12.188Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-11-22T10:15:12.188Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-22T10:15:12.189Z] Checked if tokens are valid: false, expires at: 1763806611298
+[debug] [2025-11-22T10:15:12.189Z] Checked if tokens are valid: false, expires at: 1763806611298
+[debug] [2025-11-22T10:15:12.189Z] > refreshing access token with scopes: []
+[debug] [2025-11-22T10:15:12.189Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-11-22T10:15:12.189Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-22T10:15:12.190Z] Checked if tokens are valid: false, expires at: 1763806611298
+[debug] [2025-11-22T10:15:12.190Z] Checked if tokens are valid: false, expires at: 1763806611298
+[debug] [2025-11-22T10:15:12.190Z] > refreshing access token with scopes: []
+[debug] [2025-11-22T10:15:12.191Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-11-22T10:15:12.191Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-22T10:15:12.493Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-11-22T10:15:12.493Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-22T10:15:12.504Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firestore.googleapis.com [none]
+[debug] [2025-11-22T10:15:12.504Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firestore.googleapis.com x-goog-quota-user=projects/azan-gemini
+[debug] [2025-11-22T10:15:12.505Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-11-22T10:15:12.505Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-22T10:15:12.514Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebaseapphosting.googleapis.com [none]
+[debug] [2025-11-22T10:15:12.514Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebaseapphosting.googleapis.com x-goog-quota-user=projects/azan-gemini
+[debug] [2025-11-22T10:15:12.516Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-11-22T10:15:12.516Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-22T10:15:12.522Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebaseio.com [none]
+[debug] [2025-11-22T10:15:12.522Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebaseio.com x-goog-quota-user=projects/azan-gemini
+[debug] [2025-11-22T10:15:12.522Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-11-22T10:15:12.522Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-22T10:15:12.528Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firestore.googleapis.com [none]
+[debug] [2025-11-22T10:15:12.528Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firestore.googleapis.com x-goog-quota-user=projects/azan-gemini
+[debug] [2025-11-22T10:15:12.530Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-11-22T10:15:12.530Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-22T10:15:12.537Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebaseapphosting.googleapis.com [none]
+[debug] [2025-11-22T10:15:12.537Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebaseapphosting.googleapis.com x-goog-quota-user=projects/azan-gemini
+[debug] [2025-11-22T10:15:12.537Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-11-22T10:15:12.537Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-22T10:15:12.544Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebasedataconnect.googleapis.com [none]
+[debug] [2025-11-22T10:15:12.544Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebasedataconnect.googleapis.com x-goog-quota-user=projects/azan-gemini
+[debug] [2025-11-22T10:15:12.544Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-11-22T10:15:12.544Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-22T10:15:12.551Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/cloudfunctions.googleapis.com [none]
+[debug] [2025-11-22T10:15:12.551Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/cloudfunctions.googleapis.com x-goog-quota-user=projects/azan-gemini
+[debug] [2025-11-22T10:15:12.551Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-11-22T10:15:12.551Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-22T10:15:12.559Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/cloudfunctions.googleapis.com [none]
+[debug] [2025-11-22T10:15:12.559Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/cloudfunctions.googleapis.com x-goog-quota-user=projects/azan-gemini
+[debug] [2025-11-22T10:15:12.559Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-11-22T10:15:12.559Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-22T10:15:12.566Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebaseio.com [none]
+[debug] [2025-11-22T10:15:12.566Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebaseio.com x-goog-quota-user=projects/azan-gemini
+[debug] [2025-11-22T10:15:12.566Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-11-22T10:15:12.566Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-22T10:15:12.570Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebasedataconnect.googleapis.com [none]
+[debug] [2025-11-22T10:15:12.570Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebasedataconnect.googleapis.com x-goog-quota-user=projects/azan-gemini
+[debug] [2025-11-22T10:15:13.969Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebasedataconnect.googleapis.com 403
+[debug] [2025-11-22T10:15:13.969Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebasedataconnect.googleapis.com [omitted]
+[debug] [2025-11-22T10:15:13.972Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebaseapphosting.googleapis.com 403
+[debug] [2025-11-22T10:15:13.972Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebaseapphosting.googleapis.com [omitted]
+[debug] [2025-11-22T10:15:13.978Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firestore.googleapis.com 403
+[debug] [2025-11-22T10:15:13.978Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firestore.googleapis.com [omitted]
+[debug] [2025-11-22T10:15:13.978Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/cloudfunctions.googleapis.com 403
+[debug] [2025-11-22T10:15:13.978Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/cloudfunctions.googleapis.com [omitted]
+[debug] [2025-11-22T10:15:13.979Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebaseio.com 403
+[debug] [2025-11-22T10:15:13.979Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebaseio.com [omitted]
+[debug] [2025-11-22T10:15:13.979Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebasedataconnect.googleapis.com 403
+[debug] [2025-11-22T10:15:13.979Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebasedataconnect.googleapis.com [omitted]
+[debug] [2025-11-22T10:15:13.980Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebaseapphosting.googleapis.com 403
+[debug] [2025-11-22T10:15:13.980Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebaseapphosting.googleapis.com [omitted]
+[debug] [2025-11-22T10:15:13.987Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firestore.googleapis.com 403
+[debug] [2025-11-22T10:15:13.987Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firestore.googleapis.com [omitted]
+[debug] [2025-11-22T10:15:14.007Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/cloudfunctions.googleapis.com 403
+[debug] [2025-11-22T10:15:14.007Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/cloudfunctions.googleapis.com [omitted]
+[debug] [2025-11-22T10:15:14.009Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-11-22T10:15:14.009Z] > authorizing via signed-in user (azan96593@gmail.com)
+[debug] [2025-11-22T10:15:14.009Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-11-22T10:15:14.009Z] > authorizing via signed-in user (azan96593@gmail.com)
+[debug] [2025-11-22T10:15:14.011Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-11-22T10:15:14.011Z] > authorizing via signed-in user (azan96593@gmail.com)
+[debug] [2025-11-22T10:15:14.012Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-11-22T10:15:14.012Z] > authorizing via signed-in user (azan96593@gmail.com)
+[debug] [2025-11-22T10:15:14.204Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebaseio.com 403
+[debug] [2025-11-22T10:15:14.204Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebaseio.com [omitted]
+[debug] [2025-12-03T22:01:10.451Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-12-03T22:01:10.453Z] > authorizing via signed-in user (azan96593@gmail.com)
+[debug] [2025-12-03T22:01:10.455Z] Checked if tokens are valid: false, expires at: 1764673915693
+[debug] [2025-12-03T22:01:10.455Z] Checked if tokens are valid: false, expires at: 1764673915693
+[debug] [2025-12-03T22:01:10.455Z] > refreshing access token with scopes: []
+[debug] [2025-12-03T22:01:10.456Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-12-03T22:01:10.456Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-03T22:01:10.476Z] Checked if tokens are valid: false, expires at: 1764673915693
+[debug] [2025-12-03T22:01:10.477Z] Checked if tokens are valid: false, expires at: 1764673915693
+[debug] [2025-12-03T22:01:10.477Z] > refreshing access token with scopes: []
+[debug] [2025-12-03T22:01:10.477Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-12-03T22:01:10.477Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-03T22:01:10.478Z] Checked if tokens are valid: false, expires at: 1764673915693
+[debug] [2025-12-03T22:01:10.478Z] Checked if tokens are valid: false, expires at: 1764673915693
+[debug] [2025-12-03T22:01:10.478Z] > refreshing access token with scopes: []
+[debug] [2025-12-03T22:01:10.478Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-12-03T22:01:10.478Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-03T22:01:10.483Z] Checked if tokens are valid: false, expires at: 1764673915693
+[debug] [2025-12-03T22:01:10.483Z] Checked if tokens are valid: false, expires at: 1764673915693
+[debug] [2025-12-03T22:01:10.483Z] > refreshing access token with scopes: []
+[debug] [2025-12-03T22:01:10.483Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-12-03T22:01:10.484Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-03T22:01:10.485Z] Checked if tokens are valid: false, expires at: 1764673915693
+[debug] [2025-12-03T22:01:10.485Z] Checked if tokens are valid: false, expires at: 1764673915693
+[debug] [2025-12-03T22:01:10.485Z] > refreshing access token with scopes: []
+[debug] [2025-12-03T22:01:10.485Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-12-03T22:01:10.485Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-03T22:01:10.486Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-12-03T22:01:10.486Z] > authorizing via signed-in user (azan96593@gmail.com)
+[debug] [2025-12-03T22:01:10.486Z] Checked if tokens are valid: false, expires at: 1764673915693
+[debug] [2025-12-03T22:01:10.486Z] Checked if tokens are valid: false, expires at: 1764673915693
+[debug] [2025-12-03T22:01:10.486Z] > refreshing access token with scopes: []
+[debug] [2025-12-03T22:01:10.486Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-12-03T22:01:10.486Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-03T22:01:10.487Z] Checked if tokens are valid: false, expires at: 1764673915693
+[debug] [2025-12-03T22:01:10.487Z] Checked if tokens are valid: false, expires at: 1764673915693
+[debug] [2025-12-03T22:01:10.487Z] > refreshing access token with scopes: []
+[debug] [2025-12-03T22:01:10.488Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-12-03T22:01:10.488Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-03T22:01:10.489Z] Checked if tokens are valid: false, expires at: 1764673915693
+[debug] [2025-12-03T22:01:10.489Z] Checked if tokens are valid: false, expires at: 1764673915693
+[debug] [2025-12-03T22:01:10.489Z] > refreshing access token with scopes: []
+[debug] [2025-12-03T22:01:10.489Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-12-03T22:01:10.489Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-03T22:01:10.490Z] Checked if tokens are valid: false, expires at: 1764673915693
+[debug] [2025-12-03T22:01:10.490Z] Checked if tokens are valid: false, expires at: 1764673915693
+[debug] [2025-12-03T22:01:10.490Z] > refreshing access token with scopes: []
+[debug] [2025-12-03T22:01:10.490Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-12-03T22:01:10.490Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-03T22:01:10.492Z] Checked if tokens are valid: false, expires at: 1764673915693
+[debug] [2025-12-03T22:01:10.492Z] Checked if tokens are valid: false, expires at: 1764673915693
+[debug] [2025-12-03T22:01:10.492Z] > refreshing access token with scopes: []
+[debug] [2025-12-03T22:01:10.492Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-12-03T22:01:10.492Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-03T22:01:10.818Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-12-03T22:01:10.818Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-03T22:01:10.841Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firestore.googleapis.com [none]
+[debug] [2025-12-03T22:01:10.841Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firestore.googleapis.com x-goog-quota-user=projects/azan-gemini
+[debug] [2025-12-03T22:01:10.844Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-12-03T22:01:10.844Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-03T22:01:10.851Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebasedataconnect.googleapis.com [none]
+[debug] [2025-12-03T22:01:10.851Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebasedataconnect.googleapis.com x-goog-quota-user=projects/azan-gemini
+[debug] [2025-12-03T22:01:10.853Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-12-03T22:01:10.853Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-03T22:01:10.861Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/cloudfunctions.googleapis.com [none]
+[debug] [2025-12-03T22:01:10.861Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/cloudfunctions.googleapis.com x-goog-quota-user=projects/azan-gemini
+[debug] [2025-12-03T22:01:10.862Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-12-03T22:01:10.862Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-03T22:01:10.868Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebaseio.com [none]
+[debug] [2025-12-03T22:01:10.868Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebaseio.com x-goog-quota-user=projects/azan-gemini
+[debug] [2025-12-03T22:01:10.869Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-12-03T22:01:10.869Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-03T22:01:10.876Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firestore.googleapis.com [none]
+[debug] [2025-12-03T22:01:10.876Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firestore.googleapis.com x-goog-quota-user=projects/azan-gemini
+[debug] [2025-12-03T22:01:10.877Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-12-03T22:01:10.877Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-03T22:01:10.881Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebaseapphosting.googleapis.com [none]
+[debug] [2025-12-03T22:01:10.881Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebaseapphosting.googleapis.com x-goog-quota-user=projects/azan-gemini
+[debug] [2025-12-03T22:01:10.882Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-12-03T22:01:10.882Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-03T22:01:10.889Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/cloudfunctions.googleapis.com [none]
+[debug] [2025-12-03T22:01:10.889Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/cloudfunctions.googleapis.com x-goog-quota-user=projects/azan-gemini
+[debug] [2025-12-03T22:01:10.889Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-12-03T22:01:10.889Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-03T22:01:10.897Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebaseio.com [none]
+[debug] [2025-12-03T22:01:10.897Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebaseio.com x-goog-quota-user=projects/azan-gemini
+[debug] [2025-12-03T22:01:10.897Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-12-03T22:01:10.898Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-03T22:01:10.909Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebaseapphosting.googleapis.com [none]
+[debug] [2025-12-03T22:01:10.909Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebaseapphosting.googleapis.com x-goog-quota-user=projects/azan-gemini
+[debug] [2025-12-03T22:01:10.909Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-12-03T22:01:10.909Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-03T22:01:10.917Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebasedataconnect.googleapis.com [none]
+[debug] [2025-12-03T22:01:10.917Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebasedataconnect.googleapis.com x-goog-quota-user=projects/azan-gemini
+[debug] [2025-12-03T22:01:12.298Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebaseio.com 403
+[debug] [2025-12-03T22:01:12.298Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebaseio.com [omitted]
+[debug] [2025-12-03T22:01:12.302Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebasedataconnect.googleapis.com 403
+[debug] [2025-12-03T22:01:12.302Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebasedataconnect.googleapis.com [omitted]
+[debug] [2025-12-03T22:01:12.302Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebaseapphosting.googleapis.com 403
+[debug] [2025-12-03T22:01:12.302Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebaseapphosting.googleapis.com [omitted]
+[debug] [2025-12-03T22:01:12.303Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/cloudfunctions.googleapis.com 403
+[debug] [2025-12-03T22:01:12.303Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/cloudfunctions.googleapis.com [omitted]
+[debug] [2025-12-03T22:01:12.308Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebaseio.com 403
+[debug] [2025-12-03T22:01:12.308Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebaseio.com [omitted]
+[debug] [2025-12-03T22:01:12.308Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebaseapphosting.googleapis.com 403
+[debug] [2025-12-03T22:01:12.308Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebaseapphosting.googleapis.com [omitted]
+[debug] [2025-12-03T22:01:12.309Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firestore.googleapis.com 403
+[debug] [2025-12-03T22:01:12.309Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firestore.googleapis.com [omitted]
+[debug] [2025-12-03T22:01:12.319Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebasedataconnect.googleapis.com 403
+[debug] [2025-12-03T22:01:12.319Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firebasedataconnect.googleapis.com [omitted]
+[debug] [2025-12-03T22:01:13.447Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firestore.googleapis.com 403
+[debug] [2025-12-03T22:01:13.447Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/firestore.googleapis.com [omitted]
+[debug] [2025-12-03T22:01:13.469Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/cloudfunctions.googleapis.com 403
+[debug] [2025-12-03T22:01:13.469Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/azan-gemini/services/cloudfunctions.googleapis.com [omitted]
+[debug] [2025-12-03T22:01:13.470Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-12-03T22:01:13.470Z] > authorizing via signed-in user (azan96593@gmail.com)
+[debug] [2025-12-03T22:01:13.471Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-12-03T22:01:13.471Z] > authorizing via signed-in user (azan96593@gmail.com)
+[debug] [2025-12-03T22:01:13.473Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-12-03T22:01:13.473Z] > authorizing via signed-in user (azan96593@gmail.com)
+[debug] [2025-12-03T22:01:13.473Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-12-03T22:01:13.473Z] > authorizing via signed-in user (azan96593@gmail.com)
