@@ -1,3 +1,5 @@
+
+
 # Important 2 Types of Database in firebase Realtime Database and Cloud Firestore
 
 **The core difference lies in the database product you are using**:

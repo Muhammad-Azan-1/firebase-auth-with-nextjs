@@ -1,25 +1,25 @@
 interface InputProps {
-  id : string,
-  name : string,
-  type : string,
-  autoComplete : string,
+  id: string,
+  name: string,
+  type: string,
+  autoComplete: string,
   value: string,
-  label:string,
-  onChange : (e: React.ChangeEvent<HTMLInputElement>) => void,
-  
+  label: string,
+  onChange: (e: React.ChangeEvent<HTMLInputElement>) => void,
+
 }
 
 
 interface userSignUp {
-  name:string , 
-  email:string , 
-  password:string , 
+  name: string,
+  email: string,
+  password: string,
 }
 
 
 interface LoginUser {
-  email : string,
-  password : string
+  email: string,
+  password: string
 }
 
-export type {InputProps , userSignUp , LoginUser }
+export type { InputProps, userSignUp, LoginUser }

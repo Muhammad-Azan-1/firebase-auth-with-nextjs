@@ -4,7 +4,8 @@ import { createSlice } from "@reduxjs/toolkit";
 const initialState = {
     user: null,
     loading: false,
-    error: null
+    error: null,
+    emailSent: false  // Track if verification email has been sent
 }
 
 
@@ -20,10 +21,11 @@ let authSlice = createSlice({
         },
 
         LOGIN_SUCCESS: (state, action) => {
-            console.log("login success" , action.payload)
+            console.log("login success", action.payload)
             state.loading = false
             state.user = action.payload
             state.error = null
+            state.emailSent = false  // Reset signup state when user logs in
         },
 
         LOGIN_FAILURE: (state, action) => {
@@ -37,6 +39,17 @@ let authSlice = createSlice({
             state.user = null
             state.loading = false
             state.error = null
+            state.emailSent = false
+        },
+
+        EMAIL_VERIFICATION_SENT: (state) => {
+            console.log("Email verification sent")
+            state.loading = false
+            state.emailSent = true
+        },
+
+        RESET_EMAIL_SENT: (state) => {
+            state.emailSent = false
         },
 
     }
@@ -44,4 +57,4 @@ let authSlice = createSlice({
 
 
 export default authSlice.reducer
-export const {LOGIN_START,LOGIN_SUCCESS, LOGIN_FAILURE, LOGOUT } = authSlice.actions
+export const { LOGIN_START, LOGIN_SUCCESS, LOGIN_FAILURE, LOGOUT, EMAIL_VERIFICATION_SENT, RESET_EMAIL_SENT } = authSlice.actions
